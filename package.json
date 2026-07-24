@@ -1,15 +1,16 @@
 {
-  "name": "Git User Activity CLI",
+  "name": "Git_User_Activity_CLI",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "index.js"
   },
-  "bin":{
+  "bin": {
     "github-activity": "index.js"
   },
   "keywords": [],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "type": "module"
 }
